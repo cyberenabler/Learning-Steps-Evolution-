@@ -21,3 +21,21 @@ Deployment Highlights
    
 Contributing
 Contributions to refine infrastructure scripts or add monitoring dashboards are welcome. Create a pull request with a clear description of your changes.
+
+[GitHub Actions CI/CD]
+   │
+   ├──> [Terraform]
+   │     └──> [Azure Infrastructure]
+   │
+   └──> [Docker]
+         └──> [Azure Container Registry]
+               │
+               └──> [Azure Kubernetes Service - AKS]
+                     │
+                     ├──> [App Deployment]
+                     │
+                     └──> [Prometheus & Grafana]
+                           └──> [Live Monitoring]
+
+Workflow Summary:
+The GitHub Actions pipeline automates everything. It simultaneously triggers Terraform to provision your cloud infrastructure, and Docker to build and store your application image in Azure.
